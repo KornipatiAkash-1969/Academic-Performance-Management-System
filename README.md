@@ -6,6 +6,18 @@ The system provides separate portals for **Teachers, Students, and Coordinators*
 
 ---
 
+## 🌐 Live Links
+
+| Resource | Link |
+|----------|------|
+| **Live Web App** | [https://academic-performance-nine.vercel.app](https://academic-performance-nine.vercel.app) |
+| **Login Page** | [https://academic-performance-nine.vercel.app/login](https://academic-performance-nine.vercel.app/login) |
+| **Backend API** | [https://backend-pi-six-87.vercel.app](https://backend-pi-six-87.vercel.app) |
+| **GitHub Repository** | [KornipatiAkash-1969/Academic-Performance-Management-System](https://github.com/KornipatiAkash-1969/Academic-Performance-Management-System) |
+| **Deployment Guide** | [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) |
+
+---
+
 ## 🚀 Project Overview
 
 The **Academic Performance Management System (APMS)** is a centralized academic management platform that simplifies the process of managing student academic information.
@@ -371,8 +383,7 @@ Future versions of the application may include:
 - 🔔 Real-time notifications
 - 🔑 Password reset functionality
 - 📱 Improved mobile responsiveness
-- ☁️ Cloud database integration
-- 🚀 Production deployment
+- ☁️ Cloud database integration (persistent hosted DB for serverless deployments)
 
 ---
 
@@ -406,11 +417,13 @@ GitHub Profile:
 
 ---
 
-# 📌 Repository
+# 📌 Links & Repository
 
-**Academic Performance Management System**
-
-[Academic Performance Management System – GitHub Repository](https://github.com/KornipatiAkash-1969/Academic-Performance-Management-System)
+- **Live Frontend:** [https://academic-performance-nine.vercel.app](https://academic-performance-nine.vercel.app)
+- **Live Login:** [https://academic-performance-nine.vercel.app/login](https://academic-performance-nine.vercel.app/login)
+- **Live Backend API:** [https://backend-pi-six-87.vercel.app](https://backend-pi-six-87.vercel.app)
+- **GitHub Repository:** [Academic Performance Management System – GitHub Repository](https://github.com/KornipatiAkash-1969/Academic-Performance-Management-System)
+- **Developer Profile:** [Kornipati Akash Babu – GitHub](https://github.com/KornipatiAkash-1969)
 
 ---
 

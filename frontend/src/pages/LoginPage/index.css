@@ -6,7 +6,7 @@
   width: 100%;
   min-height: 100vh;
   margin: 0;
-  padding: 32px 20px;
+  padding: 24px 20px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -17,7 +17,8 @@
     radial-gradient(at 50% 100%, rgba(5, 150, 105, 0.16) 0px, transparent 50%),
     radial-gradient(at 100% 100%, rgba(30, 27, 75, 0.4) 0px, transparent 50%);
   position: relative;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
   box-sizing: border-box;
 }
 

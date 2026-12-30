@@ -136,86 +136,38 @@ function LoginForm() {
           <div className="hero-grid-pattern"></div>
 
           <div className="hero-content">
-            {/* BRAND BADGE */}
-            <div className="hero-top-badge">
-              <svg className="hero-badge-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-              </svg>
-              <span>ACADEMIC PERFORMANCE MANAGEMENT</span>
-            </div>
-
             {/* HEADLINE */}
             <div className="hero-headline-group">
+              <div className="hero-top-badge">
+                <svg className="hero-badge-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                <span>APMS</span>
+              </div>
               <h1 className="hero-heading">
-                Smart Academic Analytics & Portal
+                Academic Performance Management System
               </h1>
               <p className="hero-tagline">
-                Centralized academic intelligence platform for real-time grade calculations, marks management, student tracking, and faculty coordination.
+                Track marks, grades, and coordination in one place.
               </p>
             </div>
 
-            {/* LIVE PREVIEW WIDGET */}
-            <div className="hero-mini-widget">
-              <div className="widget-header">
-                <div className="widget-dot-row">
-                  <span className="dot dot-green"></span>
-                  <span className="widget-live-label">LIVE SYSTEM METRICS</span>
-                </div>
-                <span className="widget-pill">Active Session</span>
-              </div>
-              <div className="widget-stats-grid">
-                <div className="widget-stat-card">
-                  <span className="stat-value">3 Roles</span>
-                  <span className="stat-desc">Role-Gated Portals</span>
-                </div>
-                <div className="widget-stat-card">
-                  <span className="stat-value">Instant</span>
-                  <span className="stat-desc">GPA & Marks Sync</span>
-                </div>
-                <div className="widget-stat-card">
-                  <span className="stat-value">100%</span>
-                  <span className="stat-desc">Secure JWT Auth</span>
-                </div>
-              </div>
-            </div>
-
-            {/* VALUE PROPOSITIONS */}
-            <div className="hero-features-list">
-              <div className="feature-item">
-                <div className="feature-icon-box">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M18 20V10M12 20V4M6 20v-6"></path>
-                  </svg>
-                </div>
-                <div className="feature-text">
-                  <h4>Automated Grading & Performance</h4>
-                  <p>Real-time computation of totals, percentages, and performance tiers.</p>
-                </div>
-              </div>
-
-              <div className="feature-item">
-                <div className="feature-icon-box">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                  </svg>
-                </div>
-                <div className="feature-text">
-                  <h4>Role-Based Access Control</h4>
-                  <p>Dedicated workspaces tailored for Coordinators, Teachers, and Students.</p>
-                </div>
-              </div>
-            </div>
-
-            {/* SYSTEM STATUS FOOTER */}
-            <div className="hero-footer-status">
-              <div className="status-indicator">
-                <span className="status-pulse-dot"></span>
-                <span>System Operational • Node & SQLite Engine</span>
-              </div>
-              <span className="version-tag">v2.4 Enterprise</span>
-            </div>
+            {/* COMPACT HIGHLIGHTS */}
+            <ul className="hero-highlights">
+              <li>
+                <span className="highlight-dot"></span>
+                <span>Automated grading &amp; marks</span>
+              </li>
+              <li>
+                <span className="highlight-dot"></span>
+                <span>Role-based dashboards</span>
+              </li>
+              <li>
+                <span className="highlight-dot"></span>
+                <span>Coordinator notes &amp; updates</span>
+              </li>
+            </ul>
           </div>
         </div>
 
@@ -224,24 +176,19 @@ function LoginForm() {
 
           {/* MOBILE BRAND HEADER (Visible on small screens) */}
           <div className="mobile-brand-banner">
-            <div className="mobile-logo-badge">🎓 APMS Portal</div>
-            <h2>Sign In to Portal</h2>
-            <p>Access your academic workspace</p>
+            <div className="mobile-logo-badge">🎓 Academic Performance Management System</div>
+            <h2>Welcome Back</h2>
           </div>
 
           {/* DESKTOP HEADER */}
           <div className="form-panel-header">
-            <div className="header-eyebrow">
-              <span className="eyebrow-line"></span>
-              <span>AUTHENTICATION</span>
-            </div>
             <h2>Welcome Back</h2>
-            <p>Select your portal role and sign in to manage your academic workspace.</p>
+            <p>Sign in to continue.</p>
           </div>
 
           {/* ROLE SELECTOR TABS */}
           <div className="role-selector-section">
-            <label className="section-label">SELECT PORTAL ROLE</label>
+            <label className="section-label">ROLE</label>
             <div className="role-pills-bar">
               {demoAccounts.map((account) => {
                 const isActive = selectedRole === account.role;
@@ -287,12 +234,9 @@ function LoginForm() {
 
             {/* EMAIL FIELD */}
             <div className="form-group">
-              <label htmlFor="email">
-                Email Address
-                <span className="active-role-tag" style={{ color: currentRoleConfig.accentColor }}>
-                  ({currentRoleConfig.label})
-                </span>
-              </label>
+              <div className="label-row">
+                <label htmlFor="email">Email</label>
+              </div>
               <div className="input-box">
                 <span className="input-box-icon">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -332,7 +276,7 @@ function LoginForm() {
                   type={showPassword ? 'text' : 'password'}
                   name="password"
                   className="input-box-field"
-                  placeholder="Enter password (e.g. 123456)"
+                  placeholder="Enter password"
                   value={formData.password}
                   onChange={handleChange}
                   autoComplete="current-password"
@@ -371,13 +315,6 @@ function LoginForm() {
                 <span className="checkbox-custom"></span>
                 <span className="checkbox-label">Keep me signed in</span>
               </label>
-
-              <span className="secure-badge">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                </svg>
-                Encrypted
-              </span>
             </div>
 
             {/* SUBMIT BUTTON */}
@@ -400,7 +337,7 @@ function LoginForm() {
                 </span>
               ) : (
                 <span className="btn-text-state">
-                  <span>Sign In as {currentRoleConfig.label}</span>
+                  <span>Sign In</span>
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                     <line x1="5" y1="12" x2="19" y2="12"></line>
                     <polyline points="12 5 19 12 12 19"></polyline>
@@ -410,28 +347,9 @@ function LoginForm() {
             </button>
           </form>
 
-          {/* QUICK CREDENTIAL CHIPS */}
-          <div className="quick-fill-section">
-            <span className="quick-fill-label">Quick autofill:</span>
-            <div className="quick-fill-chips">
-              {demoAccounts.map((account) => (
-                <button
-                  key={account.role}
-                  type="button"
-                  className={`quick-chip ${selectedRole === account.role ? 'active' : ''}`}
-                  onClick={() => handleSelectRole(account)}
-                  title={`Fill ${account.label} credentials`}
-                >
-                  <span className="chip-role-dot" style={{ backgroundColor: account.accentColor }}></span>
-                  <span className="chip-name">{account.label}</span>
-                </button>
-              ))}
-            </div>
-          </div>
-
           {/* FOOTER */}
           <div className="login-footer-info">
-            <p>Protected by Academic Performance Access Management • 2026</p>
+            <p>© 2026 Academic Performance Management System</p>
           </div>
 
         </div>
