@@ -89,6 +89,41 @@
   margin-top: 8px;
 }
 
+.password-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-input-wrap input {
+  padding-right: 46px;
+}
+
+.student-form .eye-toggle-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: auto;
+  margin: 0;
+  padding: 6px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  box-shadow: none;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.student-form .eye-toggle-btn:hover {
+  color: #0F172A;
+  filter: none;
+  transform: translateY(-50%);
+}
+
 .student-form button:hover {
   transform: translateY(-1px);
   filter: brightness(1.08);

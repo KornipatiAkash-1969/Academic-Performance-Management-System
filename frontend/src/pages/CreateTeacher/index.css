@@ -95,6 +95,32 @@
   margin-top: 8px;
 }
 
+.teacher-form .eye-toggle-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: auto;
+  margin: 0;
+  padding: 6px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  box-shadow: none;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.teacher-form .eye-toggle-btn:hover:not(:disabled) {
+  color: #0F172A;
+  background: transparent;
+  box-shadow: none;
+  transform: translateY(-50%);
+}
+
 .teacher-form button:hover:not(:disabled) {
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(79, 70, 229, 0.4);
