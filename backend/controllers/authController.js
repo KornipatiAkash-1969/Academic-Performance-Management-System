@@ -66,13 +66,17 @@ const registerUser =
 
   } = req.body;
 
+  const finalPassword =
+    password && String(password).trim()
+      ? password
+      : '123456';
+
   // VALIDATION
 
   if (
 
     !name ||
     !email ||
-    !password ||
     !role
 
   ) {
@@ -82,7 +86,7 @@ const registerUser =
       success: false,
 
       message:
-      'All fields are required'
+      'Name, email, and role are required'
 
     });
 
@@ -140,7 +144,7 @@ const registerUser =
         const hashedPassword =
           await bcrypt.hash(
 
-            password,
+            finalPassword,
             10
 
           );

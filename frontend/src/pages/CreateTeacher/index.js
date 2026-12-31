@@ -21,7 +21,7 @@ function CreateTeacher() {
 
       name: '',
       email: '',
-      password: '',
+      password: '123456',
       role: 'teacher'
 
     });
@@ -60,7 +60,10 @@ function CreateTeacher() {
 
     try {
 
-      await registerUser(formData);
+      await registerUser({
+        ...formData,
+        password: formData.password || '123456'
+      });
 
       alert(
         'Teacher Created Successfully'
@@ -70,7 +73,7 @@ function CreateTeacher() {
 
         name: '',
         email: '',
-        password: '',
+        password: '123456',
         role: 'teacher'
 
       });
@@ -169,16 +172,15 @@ function CreateTeacher() {
           <div className="input-group">
 
             <label>
-              Password
+              Password (Default: 123456)
             </label>
 
             <input
               type="password"
               name="password"
-              placeholder="Enter Password"
+              placeholder="Enter Password (default: 123456)"
               value={formData.password}
               onChange={handleChange}
-              required
             />
 
           </div>

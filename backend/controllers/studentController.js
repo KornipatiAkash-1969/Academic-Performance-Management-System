@@ -39,13 +39,17 @@ async (req, res) => {
 
   } = req.body;
 
+  const finalPassword =
+    password && String(password).trim()
+      ? password
+      : '123456';
+
   // VALIDATION
 
   if (
 
     !name ||
-    !email ||
-    !password
+    !email
 
   ) {
 
@@ -54,7 +58,7 @@ async (req, res) => {
       success: false,
 
       message:
-      'All fields are required'
+      'Name and email are required'
 
     });
 
@@ -67,7 +71,7 @@ async (req, res) => {
     const hashedPassword =
       await bcrypt.hash(
 
-        password,
+        finalPassword,
         10
 
       );

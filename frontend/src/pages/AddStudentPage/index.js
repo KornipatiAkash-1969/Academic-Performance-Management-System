@@ -17,7 +17,7 @@ function AddStudentPage() {
 
       name: '',
       email: '',
-      password: '',
+      password: '123456',
       role: 'student'
 
     });
@@ -60,7 +60,10 @@ function AddStudentPage() {
     try {
 
       const response =
-        await createStudent(formData);
+        await createStudent({
+          ...formData,
+          password: formData.password || '123456'
+        });
 
       console.log(response);
 
@@ -80,7 +83,7 @@ function AddStudentPage() {
 
         name: '',
         email: '',
-        password: '',
+        password: '123456',
         role: 'student'
 
       });
@@ -181,16 +184,15 @@ function AddStudentPage() {
           <div className="input-group">
 
             <label>
-              Password
+              Password (Default: 123456)
             </label>
 
             <input
               type="password"
               name="password"
-              placeholder="Enter Password"
+              placeholder="Enter Password (default: 123456)"
               value={formData.password}
               onChange={handleChange}
-              required
             />
 
           </div>
