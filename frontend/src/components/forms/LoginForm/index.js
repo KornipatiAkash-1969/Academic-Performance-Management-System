@@ -19,6 +19,7 @@ function LoginForm() {
       label: 'Coordinator',
       sublabel: 'Full Access',
       email: 'coordinator@example.com',
+      password: '123456',
       placeholder: 'coordinator@example.com',
       accentColor: '#4F46E5',
       accentLight: '#EEF2FF',
@@ -30,6 +31,7 @@ function LoginForm() {
       label: 'Teacher',
       sublabel: 'Faculty Portal',
       email: 'teacher@example.com',
+      password: '123456',
       placeholder: 'teacher@example.com',
       accentColor: '#2563EB',
       accentLight: '#EFF6FF',
@@ -41,6 +43,7 @@ function LoginForm() {
       label: 'Student',
       sublabel: 'Learner Portal',
       email: 'student@example.com',
+      password: '123456',
       placeholder: 'student@example.com',
       accentColor: '#059669',
       accentLight: '#ECFDF5',
@@ -53,17 +56,17 @@ function LoginForm() {
     demoAccounts.find((account) => account.role === selectedRole) ||
     demoAccounts[0];
 
-  // Pre-populate email with current role default (or remembered email)
+  // Pre-populate with current role default credentials (or remembered email)
   const [formData, setFormData] = useState({
     email: localStorage.getItem('remembered_email') || demoAccounts[0].email,
-    password: ''
+    password: demoAccounts[0].password
   });
 
   const handleSelectRole = (account) => {
     setSelectedRole(account.role);
     setFormData({
       email: account.email,
-      password: ''
+      password: account.password
     });
     setErrorMessage('');
   };
